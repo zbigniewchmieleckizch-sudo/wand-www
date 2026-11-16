@@ -2,7 +2,7 @@ h1 {
   color: red;
 } 
 li {
-  border: 1px solid black;
+  border: 5px solid black;
   width: 20%;
   padding-left: 10px;
 }
